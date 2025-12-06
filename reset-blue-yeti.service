@@ -1,0 +1,11 @@
+[Unit]
+Description=Reset Blue Yeti microphone on boot
+After=multi-user.target
+
+[Service]
+Type=oneshot
+ExecStart=/usr/local/sbin/reset-blue-yeti.sh
+
+[Install]
+WantedBy=multi-user.target
+
